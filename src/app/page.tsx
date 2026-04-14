@@ -68,9 +68,9 @@ export default function LandingPage() {
         { id: "p1", name: "Mutton Biryani", price: "₹350", variant: "Popular", imageSrc: "http://img.b2bpic.net/free-photo/top-close-up-view-cabbage-with-carrots-appetizing-carrots-cabbage-plate_140725-72220.jpg" },
         { id: "p2", name: "Pahadi Tikka", price: "₹280", variant: "Chef Special", imageSrc: "http://img.b2bpic.net/free-photo/side-view-chicken-skewers-grilled-chicken-with-seasoning-sauce_141793-4855.jpg" },
         { id: "p3", name: "Chicken Afghani", price: "₹320", variant: "Popular", imageSrc: "http://img.b2bpic.net/free-photo/top-close-up-view-cabbage-with-carrots-cabbage-with-carrots-bowl_140725-72216.jpg" },
-        { id: "p4", name: "Arabic Pudding", price: "₹150", variant: "Dessert", imageSrc: "http://img.b2bpic.net/free-photo/close-up-photo-creamy-pink-cocktail-pink-plate_114579-59352.jpg" },
+        { id: "p4", name: "Arabic Pudding", price: "₹150", variant: "Dessert", imageSrc: "http://img.b2bpic.net/free-photo/sutlach-national-dessert-with-walnut-glass-tea_114579-3257.jpg?id=5588147" },
         { id: "p5", name: "Sagar Special Labsa", price: "₹400", variant: "Exclusive", imageSrc: "http://img.b2bpic.net/free-photo/grilled-fish-cutted-into-pieces-served-flatbread-with-sauces-sumac_140725-10551.jpg" },
-        { id: "p6", name: "Rose Falooda", price: "₹120", variant: "Dessert", imageSrc: "http://img.b2bpic.net/free-photo/homemade-vanilla-custard-blue-background_123827-26984.jpg" },
+        { id: "p6", name: "Rose Falooda", price: "₹120", variant: "Dessert", imageSrc: "http://img.b2bpic.net/free-photo/strawberry-milkshake-with-ice-table_140725-5486.jpg?id=7219206" },
       ]}
       title="Our Signature Dishes"
       description="From slow-cooked biryanis to our famous tandoori platters, explore the flavors that define us."
